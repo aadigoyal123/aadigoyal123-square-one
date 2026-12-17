@@ -2,6 +2,7 @@
 # Square One — Task 1
 
 **Candidate name:** Aadi Goyal
+
 **Roll number:** 260101001
 
 ## Overview
